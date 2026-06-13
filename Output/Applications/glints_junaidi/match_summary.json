@@ -1,0 +1,28 @@
+{
+  "generated_date": "2026-06-11",
+  "job_title": "Cyber Security Engineer",
+  "company_name": "Glints",
+  "apply_link": "https://id.linkedin.com/jobs/view/cyber-security-engineer-at-glints-4426183697",
+  "candidate_name": "Junaidi Rahmat",
+  "match_score": 90,
+  "score_breakdown": {
+    "title_relevance": 15,
+    "skills_overlap": 30,
+    "experience_level": 20,
+    "location_match": 15,
+    "source_recency": 10
+  },
+  "matched_skills": [
+    "Python",
+    "Git",
+    "REST APIs",
+    "Docker",
+    "PostgreSQL"
+  ],
+  "missing_skills": [],
+  "recommendation": "Strong Match \u2014 Ready to Apply",
+  "files": {
+    "cv": "CV_glints.md",
+    "cover_letter": "CoverLetter_glints.md"
+  }
+}

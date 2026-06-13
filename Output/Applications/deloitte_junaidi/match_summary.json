@@ -1,0 +1,28 @@
+{
+  "generated_date": "2026-06-11",
+  "job_title": "T&T Consultant - Innovation Cloud Development Center - Java Developer (Backend Engineer) - ID",
+  "company_name": "Deloitte",
+  "apply_link": "https://id.indeed.com/viewjob?jk=81c1e27caf710bf4",
+  "candidate_name": "Junaidi Rahmat",
+  "match_score": 95,
+  "score_breakdown": {
+    "title_relevance": 20,
+    "skills_overlap": 30,
+    "experience_level": 20,
+    "location_match": 15,
+    "source_recency": 10
+  },
+  "matched_skills": [
+    "REST APIs",
+    "PostgreSQL",
+    "Docker",
+    "Git",
+    "Node.js"
+  ],
+  "missing_skills": [],
+  "recommendation": "Strong Match \u2014 Ready to Apply",
+  "files": {
+    "cv": "CV_deloitte.md",
+    "cover_letter": "CoverLetter_deloitte.md"
+  }
+}

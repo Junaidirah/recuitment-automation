@@ -1,0 +1,7 @@
+.env
+/config/.env
+node_modules/
+dist/
+server/.env
+dashboard-app/.env
+dashboard-app/dist/

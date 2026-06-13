@@ -1,0 +1,28 @@
+{
+  "generated_date": "2026-06-11",
+  "job_title": "Data Analyst",
+  "company_name": "Welsend Malaysia",
+  "apply_link": "https://id.indeed.com/viewjob?jk=dc2c5a8c47621b03",
+  "candidate_name": "Junaidi Rahmat",
+  "match_score": 90,
+  "score_breakdown": {
+    "title_relevance": 15,
+    "skills_overlap": 30,
+    "experience_level": 20,
+    "location_match": 15,
+    "source_recency": 10
+  },
+  "matched_skills": [
+    "Python",
+    "SQL",
+    "PostgreSQL",
+    "Jupyter Notebook",
+    "Git"
+  ],
+  "missing_skills": [],
+  "recommendation": "Strong Match \u2014 Ready to Apply",
+  "files": {
+    "cv": "CV_welsend_malaysia.md",
+    "cover_letter": "CoverLetter_welsend_malaysia.md"
+  }
+}

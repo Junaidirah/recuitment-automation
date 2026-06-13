@@ -1,0 +1,28 @@
+{
+  "generated_date": "2026-06-11",
+  "job_title": "Data Engineer",
+  "company_name": "Astro Technologies Indonesia",
+  "apply_link": "https://id.indeed.com/viewjob?jk=08d38e68e1e56673",
+  "candidate_name": "Junaidi Rahmat",
+  "match_score": 90,
+  "score_breakdown": {
+    "title_relevance": 15,
+    "skills_overlap": 30,
+    "experience_level": 20,
+    "location_match": 15,
+    "source_recency": 10
+  },
+  "matched_skills": [
+    "Python",
+    "SQL",
+    "PostgreSQL",
+    "Docker",
+    "Git"
+  ],
+  "missing_skills": [],
+  "recommendation": "Strong Match \u2014 Ready to Apply",
+  "files": {
+    "cv": "CV_astro_technologies_indonesia.md",
+    "cover_letter": "CoverLetter_astro_technologies_indonesia.md"
+  }
+}

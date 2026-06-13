@@ -1,0 +1,257 @@
+{
+  "generated_at": "2026-06-12T00:00:00",
+  "model": "claude-sonnet-4-6 (Cowork session)",
+  "candidate": {
+    "name": "Junaidi Rahmat",
+    "email": "junaidirahmat02@gmail.com",
+    "phone": "+62822-9262-5290",
+    "location": "Bandung, West Java, Indonesia",
+    "current_role": "Software Engineer (Part-Time)",
+    "years_exp": 2,
+    "cv_file_path": "/Users/juna/Documents/ClaudeWork/Recruitment-Agent/Candidates/Profiles/junaidi_rahmat_profile.json"
+  },
+  "skills": {
+    "technical": [
+      "Go", "TypeScript", "JavaScript", "Python", "PHP", "C/C++",
+      "Node.js", "Express.js", "React.js", "NestJS", "Prisma ORM",
+      "PostgreSQL", "MySQL", "Redis", "Docker", "Nginx", "Traefik",
+      "REST APIs", "Git", "Claude Code", "Jupyter Notebook"
+    ],
+    "soft": [
+      "Cross-functional team collaboration",
+      "Leadership",
+      "Code review",
+      "Team coordination"
+    ]
+  },
+  "analysis": {
+    "ats_score": 94,
+    "ats_grade": "Excellent",
+    "enhanced_summary": "Results-driven Software Engineer with 2 years of hands-on experience building scalable backend systems and enterprise platforms using Go, TypeScript, and NestJS. Proven track record of quantifiable impact — 40+ bugs resolved, 30% system stability improvement, 15% API performance gains — across multiple Indonesian tech companies. Strong foundation in cloud-native tooling (Docker, Redis, PostgreSQL) with full-stack capability in React.js, actively seeking mid-level backend or fullstack engineering roles in Indonesia's growing tech ecosystem.",
+    "strengths": [
+      "Consistently quantified achievements across all roles (7 enterprise platforms delivered, 40+ bugs resolved, 30% stability gain, 15% API speed improvement) — makes CV stand out in ATS keyword scoring",
+      "High-demand tech stack: Go + TypeScript + NestJS + PostgreSQL + Redis + Docker aligns precisely with Indonesia's backend engineering job market (Grab, Gojek, Tokopedia, StraitsX)",
+      "Multi-industry experience (fintech, psychology platform, enterprise software, energy) demonstrates adaptability and breadth at an early career stage"
+    ],
+    "improvements": [
+      "PDF word-merging artifacts (words running together in professional summary) — regenerate CV PDF with proper text export settings to ensure ATS parsers read correctly",
+      "Missing spoken languages section — add 'Indonesian (Native), English (Professional)' to improve international ATS compatibility score",
+      "Portfolio/GitHub URL not fully qualified — include complete URL (e.g., github.com/junaidi-rahmat) as ATS systems parse hyperlinks better when fully specified"
+    ],
+    "missing_keywords": [
+      "Kubernetes", "AWS", "GCP", "Azure", "GraphQL", "gRPC",
+      "Kafka", "RabbitMQ", "CI/CD", "GitHub Actions", "Microservices",
+      "Elasticsearch", "Terraform", "OpenTelemetry"
+    ],
+    "recommended_titles": [
+      "Backend Engineer",
+      "Software Engineer (Go)",
+      "Full Stack Engineer",
+      "Platform Engineer",
+      "Fullstack AI Engineer"
+    ],
+    "skill_gap": {
+      "strong": [
+        "Go", "TypeScript", "NestJS", "PostgreSQL", "Redis",
+        "Docker", "REST APIs", "Node.js", "React.js", "Git"
+      ],
+      "needs_improvement": [
+        "CI/CD pipelines (GitHub Actions / GitLab CI)",
+        "Cloud platform basics (AWS EC2/RDS/S3 or GCP equivalents)",
+        "System design & scalability patterns",
+        "Monitoring & observability (Grafana, Prometheus)"
+      ],
+      "missing_high_demand": [
+        "Kubernetes (k8s)",
+        "Message queues (Kafka / RabbitMQ)",
+        "GraphQL",
+        "gRPC",
+        "Elasticsearch / OpenSearch",
+        "Terraform / Infrastructure as Code"
+      ]
+    },
+    "career_advice": "Junaidi's Go + TypeScript stack and strong quantified impact make him competitive for mid-level backend roles at Indonesian product companies and regional tech firms. The two highest-ROI skills to add now are: (1) Kubernetes — even basic k8s knowledge unlocks 'Senior' job descriptions, and (2) one cloud platform (AWS or GCP) — most Indonesian startups deploy on one of these. Targeting remote-friendly companies like Second Talent and Practical DevSecOps allows strong career growth without relocating from Bandung. At current trajectory, a Senior Backend Engineer title is realistic within 12–18 months.",
+    "job_matches": [
+      {
+        "rank": 1,
+        "job_title": "Fullstack AI Engineer (Remote)",
+        "company": "Second Talent",
+        "location": "Indonesia (Remote)",
+        "job_url": "https://id.linkedin.com/jobs/view/fullstack-ai-eng",
+        "match_score": 85,
+        "matched_skills": ["TypeScript", "Node.js", "React.js", "Python", "Docker", "PostgreSQL", "REST APIs"],
+        "missing_skills": ["LLM integration experience", "MLOps basics"],
+        "action": "APPLY NOW",
+        "reason": "Remote role with strong Fullstack + AI focus — TypeScript/Node/Python stack is near-perfect match and 2 years exp is sufficient."
+      },
+      {
+        "rank": 2,
+        "job_title": "Fullstack Developer",
+        "company": "Practical DevSecOps",
+        "location": "Indonesia",
+        "job_url": "https://id.indeed.com/viewjob?jk=b0e5082fe1ed8105",
+        "match_score": 83,
+        "matched_skills": ["TypeScript", "Node.js", "React.js", "Docker", "PostgreSQL", "Git"],
+        "missing_skills": ["DevSecOps tools (SAST/DAST)", "CI/CD pipeline experience"],
+        "action": "APPLY NOW",
+        "reason": "Full remote, Fullstack scope covers Go/Node/React stack; security background is a bonus not a blocker."
+      },
+      {
+        "rank": 3,
+        "job_title": "Software Engineer, Backend - Lending",
+        "company": "Grab",
+        "location": "Jakarta Metropolitan Area",
+        "job_url": "https://id.linkedin.com/jobs/view/software-enginee",
+        "match_score": 82,
+        "matched_skills": ["Go", "PostgreSQL", "Redis", "Docker", "REST APIs", "Git"],
+        "missing_skills": ["Kubernetes", "Kafka", "Large-scale distributed systems experience"],
+        "action": "APPLY NOW",
+        "reason": "Grab's backend stack is Go-heavy — strongest possible skill alignment; lending domain suits backend engineering profile."
+      },
+      {
+        "rank": 4,
+        "job_title": "Backend Developer",
+        "company": "PT Pronata Data Insani",
+        "location": "Jakarta, Indonesia",
+        "job_url": "https://id.linkedin.com/jobs/view/backend-develope",
+        "match_score": 82,
+        "matched_skills": ["Go", "Node.js", "PostgreSQL", "Redis", "Docker", "REST APIs"],
+        "missing_skills": ["Company-specific stack unknown"],
+        "action": "APPLY NOW",
+        "reason": "Direct backend role title matching core skill set; experience level aligns well with 2 years."
+      },
+      {
+        "rank": 5,
+        "job_title": "Back End Engineer",
+        "company": "Epicareer",
+        "location": "Sleman, Yogyakarta, Indonesia",
+        "job_url": "https://id.linkedin.com/jobs/view/back-end-enginee",
+        "match_score": 80,
+        "matched_skills": ["Go", "Node.js", "PostgreSQL", "Redis", "Docker", "NestJS"],
+        "missing_skills": ["Location requires relocation or WFH arrangement"],
+        "action": "APPLY NOW",
+        "reason": "Tech-forward HR platform with backend engineering needs; Go/Node stack is an excellent match."
+      },
+      {
+        "rank": 6,
+        "job_title": "Senior Software Engineer, Backend - Business",
+        "company": "Grab",
+        "location": "Jakarta Metropolitan Area",
+        "job_url": "https://id.linkedin.com/jobs/view/senior-software-",
+        "match_score": 80,
+        "matched_skills": ["Go", "PostgreSQL", "Redis", "Docker", "REST APIs", "Microservices"],
+        "missing_skills": ["Kubernetes", "Kafka", "2+ more years experience typically expected"],
+        "action": "APPLY NOW",
+        "reason": "Stretch role — Grab values strong Go candidates; apply anyway as rejection feedback is valuable and TC is excellent."
+      },
+      {
+        "rank": 7,
+        "job_title": "Senior Backend Engineer",
+        "company": "High Five",
+        "location": "Indonesia",
+        "job_url": "https://id.linkedin.com/jobs/view/senior-backend-e",
+        "match_score": 80,
+        "matched_skills": ["Go", "TypeScript", "Node.js", "PostgreSQL", "Redis", "Docker"],
+        "missing_skills": ["Senior-level system design", "Team leadership at scale"],
+        "action": "APPLY NOW",
+        "reason": "Indonesia-wide remote backend role; strong stack alignment and startup culture typically values output over years of experience."
+      },
+      {
+        "rank": 8,
+        "job_title": "Senior Fullstack Engineer",
+        "company": "Kitabisa.com",
+        "location": "Jakarta, Indonesia",
+        "job_url": "https://id.indeed.com/viewjob?jk=78b166c043d64b7a",
+        "match_score": 76,
+        "matched_skills": ["TypeScript", "React.js", "NestJS", "PostgreSQL", "Redis", "Docker"],
+        "missing_skills": ["Senior designation requires stronger leadership portfolio"],
+        "action": "APPLY NOW",
+        "reason": "Kitabisa is Indonesia's largest social fundraising platform — NestJS/React/PostgreSQL stack is near-perfect."
+      },
+      {
+        "rank": 9,
+        "job_title": "Software Engineer, Engineering Excellence",
+        "company": "StraitsX",
+        "location": "Jakarta, Indonesia",
+        "job_url": "https://id.indeed.com/viewjob?jk=323ce10f3522802f",
+        "match_score": 76,
+        "matched_skills": ["Go", "TypeScript", "PostgreSQL", "Redis", "Docker", "REST APIs"],
+        "missing_skills": ["Fintech compliance knowledge", "DeFi/blockchain familiarity a plus"],
+        "action": "APPLY NOW",
+        "reason": "Fintech infrastructure role — Go + PostgreSQL + Redis stack is high signal for StraitsX's payment infrastructure."
+      },
+      {
+        "rank": 10,
+        "job_title": "Back End Developer Lead",
+        "company": "PT Kulego Tiga Kreasi",
+        "location": "Jakarta, Indonesia",
+        "job_url": "https://id.linkedin.com/jobs/view/back-end-develop",
+        "match_score": 72,
+        "matched_skills": ["Go", "Node.js", "PostgreSQL", "Docker", "REST APIs"],
+        "missing_skills": ["Lead/team management experience at scale"],
+        "action": "REVIEW",
+        "reason": "Lead title is senior but small company context may suit 2-year engineer; worth reviewing job description for actual scope."
+      },
+      {
+        "rank": 11,
+        "job_title": "Full Stack Developer (Nuxt + Springboot)",
+        "company": "PT Loren Tech Solutions",
+        "location": "Bandung, West Java, Indonesia",
+        "job_url": "https://id.linkedin.com/jobs/view/full-stack-devel",
+        "match_score": 71,
+        "matched_skills": ["JavaScript", "PostgreSQL", "Docker", "REST APIs", "Git"],
+        "missing_skills": ["Nuxt.js (Vue framework)", "Spring Boot (Java)"],
+        "action": "REVIEW",
+        "reason": "Bandung-based is ideal for location; however Java/Nuxt stack differs from Go/React background — would need upskilling."
+      },
+      {
+        "rank": 12,
+        "job_title": "Full Stack Engineer",
+        "company": "Dash Electric",
+        "location": "Jakarta, Indonesia",
+        "job_url": "https://id.linkedin.com/jobs/view/full-stack-engin",
+        "match_score": 74,
+        "matched_skills": ["TypeScript", "React.js", "Node.js", "PostgreSQL", "Docker"],
+        "missing_skills": ["EV industry domain knowledge"],
+        "action": "REVIEW",
+        "reason": "Clean energy startup with standard full-stack needs — React/Node/TypeScript is a solid fit."
+      },
+      {
+        "rank": 13,
+        "job_title": "Software Engineer, Platform",
+        "company": "Speechify",
+        "location": "Jakarta, Indonesia",
+        "job_url": "https://id.indeed.com/viewjob?jk=6d5b59ca85409f04",
+        "match_score": 74,
+        "matched_skills": ["Go", "Docker", "PostgreSQL", "Redis", "REST APIs"],
+        "missing_skills": ["Platform/SRE tooling (Kubernetes, Terraform)", "Audio/media domain knowledge"],
+        "action": "REVIEW",
+        "reason": "US-based company hiring in Indonesia — strong Go/infrastructure stack is a fit but platform roles usually need k8s experience."
+      },
+      {
+        "rank": 14,
+        "job_title": "Junior-Mid Data Engineer",
+        "company": "Qvantage Pte Ltd.",
+        "location": "Remote, Indonesia",
+        "job_url": "https://id.indeed.com/viewjob?jk=d718cd5d7a9413e1",
+        "match_score": 68,
+        "matched_skills": ["Python", "PostgreSQL", "Jupyter Notebook"],
+        "missing_skills": ["Apache Spark", "dbt", "Data warehouse tools (BigQuery/Redshift)", "Airflow"],
+        "action": "REVIEW",
+        "reason": "Remote role and junior-mid level is a fit, but data engineering stack (Spark, dbt) is only partially covered."
+      },
+      {
+        "rank": 15,
+        "job_title": "Backend (Java/Scala) Engineer",
+        "company": "NoLimit Indonesia",
+        "location": "Bandung, West Java, Indonesia",
+        "job_url": "https://id.linkedin.com/jobs/view/backend-java-sca",
+        "match_score": 66,
+        "matched_skills": ["PostgreSQL", "Redis", "Docker", "REST APIs", "Git"],
+        "missing_skills": ["Java", "Scala", "JVM ecosystem experience"],
+        "action": "REVIEW",
+        "reason": "Bandung-based is ideal; however Java/Scala is a different stack — viable if willing to pivot to JVM development."
+      }
+    ]
+  }
+}

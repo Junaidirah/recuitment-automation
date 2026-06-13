@@ -1,0 +1,90 @@
+{
+  "source_file": "CV_ATS_SW_JUNAIDIRAHMAT.pdf",
+  "analyzed_date": "2026-06-11",
+  "name": "Junaidi Rahmat",
+  "email": "junaidirahmat02@gmail.com",
+  "phone": "+62822-9262-5290",
+  "location": "Bandung, West Java, Indonesia",
+  "years_of_experience": 2,
+  "current_role": "Software Engineer (Part-Time)",
+  "experience": [
+    {
+      "title": "Software Engineer (Part-Time)",
+      "company": "PT Ekhalasi Langit Biru",
+      "duration": "Nov 2024 – Present",
+      "description": "Collaborated with frontend, backend, and data teams to deliver 7 enterprise platforms and corporate digital solutions. Designed scalable system infrastructure and reusable architecture patterns. Built internal automation packages and CLI tools using Go, TypeScript, and Python. Maintained code quality through Git branching workflows and PR reviews."
+    },
+    {
+      "title": "Data Analyst Intern",
+      "company": "PT PLN - ULP Kotaraya",
+      "duration": "Jun 2025 – Aug 2025",
+      "description": "Analyzed peak load conditions at a diesel power plant and produced recommendations with a potential 5% efficiency gain. Worked with the technical services team to improve average service restoration time by 20%."
+    },
+    {
+      "title": "Backend Developer Intern",
+      "company": "PT Berbinar Insightful",
+      "duration": "Oct 2024 – Feb 2025",
+      "description": "Developed and launched 10+ backend features for a psychology platform. Resolved 40+ backend bugs and improved system stability by 30%. Optimized databases and refactored backend code, improving API response times by 15%."
+    },
+    {
+      "title": "Full Stack Developer Intern",
+      "company": "BTPN Syariah x Rakamin Academy",
+      "duration": "Feb 2024 – Mar 2024",
+      "description": "Developed backend services in Go using Clean Architecture. Integrated PostgreSQL with schema migrations and indexing. Implemented OAuth2/JWT authentication and middleware-based authorization."
+    }
+  ],
+  "skills": {
+    "technical": [
+      "Go",
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "PHP",
+      "C/C++",
+      "Node.js",
+      "Express.js",
+      "React.js",
+      "NestJS",
+      "Prisma ORM",
+      "PostgreSQL",
+      "MySQL",
+      "Redis",
+      "Docker",
+      "Nginx",
+      "Traefik",
+      "REST APIs",
+      "Git",
+      "Visual Studio Code",
+      "Claude Code",
+      "Jupyter Notebook",
+      "Arduino IDE"
+    ],
+    "soft": [
+      "Cross-functional team collaboration",
+      "Leadership",
+      "Code review",
+      "Team coordination"
+    ]
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Engineering in Engineering Physics",
+      "institution": "Telkom University",
+      "year": "Aug 2022 – Aug 2026"
+    }
+  ],
+  "certifications": [],
+  "languages": [],
+  "ats_score": 94,
+  "ats_grade": "Excellent",
+  "ats_strengths": [
+    "Highly quantified achievements throughout all roles (7 platforms, 5% efficiency gain, 20% service restoration improvement, 40+ bugs resolved, 30% stability improvement, 15% API speed gain, 50% performance improvement, 1,000+ students served)",
+    "Well-structured technical skills section with clear categorization by languages, frameworks, databases, and tools",
+    "Complete contact information with clear, dated work history across all positions"
+  ],
+  "ats_improvements": [
+    "PDF text extraction shows word-merging artifacts (e.g., words run together without spaces in the professional summary) — review the original PDF export settings to ensure clean text parsing by ATS scanners",
+    "Add a spoken languages section (e.g., Indonesian, English) to improve completeness and international ATS compatibility",
+    "Include full URLs for LinkedIn and portfolio links instead of partial text, as ATS systems parse hyperlinks better when fully qualified"
+  ]
+}

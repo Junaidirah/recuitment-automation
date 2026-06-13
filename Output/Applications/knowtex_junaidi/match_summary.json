@@ -1,0 +1,28 @@
+{
+  "generated_date": "2026-06-11",
+  "job_title": "Software Engineer (Applications Engineering)",
+  "company_name": "Knowtex",
+  "apply_link": "https://www.linkedin.com/jobs/view/software-engineer-applications-engineering-at-knowtex-4426188202",
+  "candidate_name": "Junaidi Rahmat",
+  "match_score": 85,
+  "score_breakdown": {
+    "title_relevance": 25,
+    "skills_overlap": 30,
+    "experience_level": 20,
+    "location_match": 0,
+    "source_recency": 10
+  },
+  "matched_skills": [
+    "REST APIs",
+    "Git",
+    "PostgreSQL",
+    "Docker",
+    "Node.js"
+  ],
+  "missing_skills": [],
+  "recommendation": "Strong Match \u2014 Ready to Apply",
+  "files": {
+    "cv": "CV_knowtex.md",
+    "cover_letter": "CoverLetter_knowtex.md"
+  }
+}
